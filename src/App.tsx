@@ -177,9 +177,9 @@ function ProjectStack({ item, index, navigate }: { item: Assignment; index: numb
         <span className="project-index">Bài {item.id}</span>
         <h2>{item.title}</h2>
         <h3>{item.reportTitle}</h3>
+        <button className="button button-dark project-open-button" onClick={() => navigate(`assignment-${item.id}`)}>Mở bài tập <ArrowRight size={18} /></button>
         <p>{item.description}</p>
         <div className="skill-row">{item.skills.map((skill) => <span key={skill}>{skill}</span>)}</div>
-        <button className="button button-dark" onClick={() => navigate(`assignment-${item.id}`)}>Xem báo cáo <ArrowRight size={18} /></button>
       </div>
     </motion.article>
   )
